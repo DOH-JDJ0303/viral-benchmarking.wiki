@@ -17,10 +17,10 @@ sample01,sample01.fa.gz,truth01.fa.gz,sample01_R1.fastq.gz,sample01_R2.fastq.gz,
 sample02,sample02.fa.gz,truth02.fa.gz,sample01_R1.fastq.gz,,
 sample02,sample02.fa.gz,truth02.fa.gz,,,sample03.fastq.gz
 ```
-Description of read input examples above:
-- **sample01:** paired-end Illumina reads
-- **sample02:** single-end Illumina reads
-- **sample03:** Oxford Nanopore reads
+Examples shown above:
+- **sample01:** sample with paired-end Illumina reads
+- **sample02:** sample with single-end Illumina reads
+- **sample03:** sample with Oxford Nanopore reads
 
 Samplesheet column descriptions:
 - **sample:** sample name
