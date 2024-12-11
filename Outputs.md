@@ -21,4 +21,4 @@ Assembly and read-level benchmarking results are summarized into a single, comma
 | read_cov | Percent of the truth assembly covered by at least one read. | `samtools coverage` |
 | mean_read_depth | Average read depth across the truth assembly. | `samtools coverage` |
 | mean_read_q | Average read quality (Phred) score. | `samtools coverage` |
-| mean_map_q | Average read mapping quality score with the truth assembly | `samtools coverage` |
+| mean_map_q | Average read mapping quality score with the truth assembly. | `samtools coverage` |
