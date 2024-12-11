@@ -1,7 +1,7 @@
 All outputs will be saved to the path specified by `--outdir` (default: `results/`).
 
 ## Benchmarking Results Summary (`metrics.csv`)
-Assembly and read-level benchmarking results are summarized into a single, comma-separated file located at `${outdir}/metrics.csv`. A description of the column values is provided below:
+Assembly and read-level benchmarking results are summarized into a single, comma-separated file located at `${outdir}/metrics.csv`. Column descriptions are provided below:
 | Column | Description | Source |
 |-|-|-|
 | sample | Sample name. | `input samplesheet` |
