@@ -23,9 +23,9 @@ Examples shown above:
 - **sample03:** sample with Oxford Nanopore reads
 
 Samplesheet column descriptions:
-- **sample:** sample name
-- **assembly:** file path to the assembly being tested
-- **truth:** file path to the truth sequence being compared to
-- **fastq_1:** file path to the forward Illumina reads used to create the test assembly (can be the only read provided; cannot be supplied with `fastq_l`)
-- **fastq_2:** file path to the reverse Illumina reads used to create the test assembly (must be supplied with `fastq_1`; cannot be supplied with `fastq_l`)
-- **fastq_l:** file path to the long reads used to create the test assembly (cannot be supplied with `fastq_1` and/or `fastq_2`)
+- `sample`: sample name
+- `assembly`: file path to the assembly being tested
+- `truth`: file path to the truth sequence being compared to
+- `fastq_1`: file path to the forward Illumina reads used to create the test assembly (can be the only read provided; cannot be supplied with `fastq_l`)
+- `fastq_2`: file path to the reverse Illumina reads used to create the test assembly (must be supplied with `fastq_1`; cannot be supplied with `fastq_l`)
+- `fastq_l`: file path to the long reads used to create the test assembly (cannot be supplied with `fastq_1` and/or `fastq_2`)
