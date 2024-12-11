@@ -29,3 +29,17 @@ Samplesheet column descriptions:
 - `fastq_1`: file path to the forward Illumina reads used to create the test assembly (can be the only read provided; cannot be supplied with `fastq_l`)
 - `fastq_2`: file path to the reverse Illumina reads used to create the test assembly (must be supplied with `fastq_1`; cannot be supplied with `fastq_l`)
 - `fastq_l`: file path to the long reads used to create the test assembly (cannot be supplied with `fastq_1` and/or `fastq_2`)
+
+## `--outdir`
+Path to the output directory where results should be saved.
+
+## `--length_threshold`
+How much longer the test assembly can be than the truth assembly (as a proportion of the truth assembly length) before the tool will attempt to extract the truth region from the sample assembly using Minimap2 and BedTools. This value must be >= 1. 
+> [!WARNING]
+> Nextclade will fail to align the sample assembly if it is much larger than the truth assembly.
+
+## `--read_limit`
+The maximum number of reads in the supplied FASTQ file(s) to be included in the read-level calculations. FASTQ files exceeding this threshold will be randomly subsampled to the read limit with `seqtk subseq`. The combined read count is considered for paired-end reads (i.e., fastq_1 read count * 2). Metrics are adjusted to reflect the approximate values obtained using the full read set (see example below):
+```
+ estimated full read metric = subsampled read metric * ( full read count / subsampled read count )
+``` 
