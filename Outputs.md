@@ -5,20 +5,21 @@ Assembly and read-level benchmarking results are summarized into a single, comma
 | Column | Description | Source |
 |-|-|-|
 | sample | Sample name. | `input samplesheet` |
-| nc_errors | Nextclade errors (if they occured). | `nextclade` |
-| slen | Sample assembly length (bp). | `custom script` |
-| tlen | Truth assembly length (bp). | `custom script` |
-| sub | Number of nucleotide substitutions in the sample assembly, compared to the truth assembly. | `nextclade` |
-| del | Number of nucleotide deletions in the sample assembly, compared to the truth assembly. | `nextclade` |
-| ins | Number of nucleotide insertions in the sample assembly, compared to the truth assembly. | `nextclade` |
-| miss | Number of missing nucleotides in the sample assembly located in the internal regions of the truth assembly (`N`). | `nextclade` |
-| other | Number of nucleotides in the sample that are not `A`, `T`, `C`, `G`, or `N`. | `nextclade` |
-| term | Number of missing nucleotides in the sample assembly located in the terminal regions of the truth assembly. | `nextclade` |
+| ncErrors | Nextclade errors (if they occured). | `nextclade` |
+| sampleLength | Sample assembly length (bp). | `custom script` |
+| truthLength | Truth assembly length (bp). | `custom script` |
+| substitutions | Number of nucleotide substitutions in the sample assembly, compared to the truth assembly. | `nextclade` |
+| deletions | Number of nucleotide deletions in the sample assembly, compared to the truth assembly. | `nextclade` |
+| insertions | Number of nucleotide insertions in the sample assembly, compared to the truth assembly. Does not include `fauxInsertions`. | `nextclade` |
+| fauxInsertions | Number of insertions resulting from `N` characters in the sample. These result when the reference genome contains regions absent in the sample. These are ignored when calculating accuracy. | `nextclade` |
+| missing | Number of nucleotides in the truth assembly that are missing in the sample assembly. This includes nucleotides reported in the `missing` column of the Nextclade results (`N`) and the nucleotides missing on the termini (`-`). | `nextclade` |
+| terminiMissing | Number of nucleotides located on the termini of the truth assembly that are missing in the sample assembly. This is reported separately by Nextclade. | `nextclade` |
+| nonACGTNs | Number of nucleotides in the sample that are not `A`, `T`, `C`, `G`, or `N`. | `nextclade` |
 | completeness | Percent of nucleotides in the truth assembly that aligned to the sample assembly. | `custom script` |
 | accuracy | Percent of aligned nucleotides in the sample assembly that matched the truth assembly. | `custom script` |
-| n_reads | Total number of reads (paired-end reads: `fastq_1 *2`). | `custom script` |
-| per_reads_mapped | Percent of the total reads mapped to the truth assembly. | `samtools coverage` + `custom script` |
-| read_cov | Percent of the truth assembly covered by at least one read. | `samtools coverage` |
-| mean_read_depth | Average read depth across the truth assembly. | `samtools coverage` |
-| mean_read_q | Average read quality (Phred) score. | `samtools coverage` |
-| mean_map_q | Average read mapping quality score with the truth assembly. | `samtools coverage` |
+| nReads | Total number of reads (paired-end reads: `fastq_1 *2`). | `custom script` |
+| perReadsMapped | Percent of the total reads mapped to the truth assembly. | `samtools coverage` + `custom script` |
+| readCov | Percent of the truth assembly covered by at least one read. | `samtools coverage` |
+| meanReadDepth | Average read depth across the truth assembly. | `samtools coverage` |
+| meanReadQual | Average read quality (Phred) score. | `samtools coverage` |
+| meanMapQual | Average read mapping quality score with the truth assembly. | `samtools coverage` |
